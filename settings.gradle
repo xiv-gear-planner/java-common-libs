@@ -1,6 +1,6 @@
 pluginManagement {
 	plugins {
-		id 'io.micronaut.library' version '4.5.3'
+		id 'io.micronaut.library' version '5.1.0'
 	}
 }
 
